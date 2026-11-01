@@ -28,8 +28,8 @@ android {
         applicationId = "app.forigon"
         minSdk = 24
         targetSdk = 27
-        versionCode = 1080
-        versionName = "v1.1.5"
+        versionCode = 1090
+        versionName = "v1.1.6"
     }
 
     val enableApkSplits = (providers.gradleProperty("enableApkSplits").orNull ?: "true").toBoolean()

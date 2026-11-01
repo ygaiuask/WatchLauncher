@@ -1,3 +1,10 @@
+## vv1.1.6
+
+- Add WatchLauncher module (fix embedded repo issue)
+- Add WatchLauncher app module source code
+- Initial commit: WatchLauncher - Android watch launcher based on Forigon
+
+
 ## vv1.1.5
 
 - Add WatchLauncher module (fix embedded repo issue)
